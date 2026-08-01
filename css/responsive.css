@@ -1,0 +1,248 @@
+/* ==========================================
+   RESPONSIVE DESIGN
+========================================== */
+
+/* Tablets */
+
+@media (max-width:992px){
+
+.header{
+
+    flex-direction:column;
+
+    gap:20px;
+
+    text-align:center;
+
+}
+
+.hero h2{
+
+    font-size:34px;
+
+}
+
+.stats{
+
+    grid-template-columns:repeat(2,1fr);
+
+}
+
+.card{
+
+    width:95%;
+
+}
+
+#testimoniesContainer{
+
+    width:95%;
+
+}
+
+}
+
+/* Phones */
+
+@media (max-width:768px){
+
+.logo{
+
+    width:55px;
+
+}
+
+.logo-area h1{
+
+    font-size:22px;
+
+}
+
+.hero{
+
+    padding:70px 20px;
+
+}
+
+.hero h2{
+
+    font-size:28px;
+
+}
+
+.hero p{
+
+    font-size:17px;
+
+}
+
+.stats{
+
+    grid-template-columns:1fr;
+
+}
+
+.card-footer{
+
+    flex-direction:column;
+
+    align-items:flex-start;
+
+    gap:10px;
+
+}
+
+.modal-content{
+
+    width:95%;
+
+    padding:20px;
+
+}
+
+.primary-btn,
+.secondary-btn{
+
+    width:100%;
+
+}
+
+.search-section input{
+
+    font-size:15px;
+
+}
+
+}
+
+/* Small Phones */
+
+@media (max-width:480px){
+
+body{
+
+    font-size:15px;
+
+}
+
+.header{
+
+    padding:20px;
+
+}
+
+.logo{
+
+    width:45px;
+
+}
+
+.logo-area{
+
+    flex-direction:column;
+
+}
+
+.logo-area h1{
+
+    font-size:20px;
+
+}
+
+.hero h2{
+
+    font-size:24px;
+
+}
+
+.hero p{
+
+    font-size:15px;
+
+}
+
+.section-title{
+
+    font-size:20px;
+
+}
+
+.stat-card{
+
+    padding:20px;
+
+}
+
+.stat-card h2{
+
+    font-size:30px;
+
+}
+
+.testimony-card{
+
+    padding:18px;
+
+}
+
+.card{
+
+    padding:18px;
+
+}
+
+textarea{
+
+    min-height:120px;
+
+}
+
+}
+
+/* Large Screens */
+
+@media (min-width:1400px){
+
+.hero{
+
+    padding:120px;
+
+}
+
+.hero h2{
+
+    font-size:52px;
+
+}
+
+.card{
+
+    max-width:1200px;
+
+}
+
+#testimoniesContainer{
+
+    max-width:1200px;
+
+}
+
+.stats{
+
+    max-width:1200px;
+
+}
+
+}
+
+/* Landscape Phones */
+
+@media (max-height:500px){
+
+.hero{
+
+    padding:40px 20px;
+
+}
+
+}

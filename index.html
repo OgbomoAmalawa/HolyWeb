@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🙏 Living Testimonies</title>
+
+    <link rel="icon" href="assets/logo.png">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+
+<header class="header">
+
+    <div class="logo-area">
+
+        <img src="assets/logo.png"
+             alt="Church Logo"
+             class="logo">
+
+        <div>
+
+            <h1>United Christian Fire 🔥 and Miracle Fellowship</h1>
+
+            <p>Where Lives Are Changed Through Prayer</p>
+
+        </div>
+
+    </div>
+
+    <div class="header-buttons">
+
+        <button id="shareBtn" class="primary-btn">
+
+            ✍️ Share Testimony
+
+        </button>
+
+        <a href="https://chat.whatsapp.com/COr14HXonaVF3NHUSnvOVM?s=sw&p=a&ilr=0"
+           target="_blank"
+           class="whatsapp-btn">
+
+            💚 Join WhatsApp
+
+        </a>
+
+    </div>
+
+</header>
+
+<!-- ================= HERO ================= -->
+
+<section class="hero">
+
+    <div class="hero-overlay">
+
+        <div class="hero-content">
+
+            <img
+                src="assets/unitedc.png"
+                alt="United Christian Fellowship"
+                class="hero-banner">
+
+            <h1>
+
+                United Christian Fire 🔥 and Miracle Fellowship
+
+            </h1>
+
+            <h2>
+
+                Daily Night Prayer at the Prophetic Altar of Fire
+
+            </h2>
+
+            <p>
+
+                Join believers from around the world every night as we
+                worship, pray, testify and experience God's power,
+                healing, deliverance and transformation.
+
+            </p>
+
+            <div class="hero-buttons">
+
+                <button id="shareBtnHero"
+                        class="primary-btn">
+
+                    🙌 Share Your Testimony
+
+                </button>
+
+                <a href="https://chat.whatsapp.com/COr14HXonaVF3NHUSnvOVM?s=sw&p=a&ilr=0"
+                   target="_blank"
+                   class="whatsapp-btn">
+
+                    💚 Join Our WhatsApp Prayer Group
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<style>
+
+.hero{
+
+    background:linear-gradient(135deg,#6d0000,#b71c1c);
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    padding:60px 20px;
+
+}
+
+.hero-overlay{
+
+    width:100%;
+
+    max-width:1000px;
+
+}
+
+.hero-banner{
+
+    width:100%;
+
+    max-width:450px;
+
+    border-radius:20px;
+
+    box-shadow:0 20px 40px rgba(0,0,0,.35);
+
+    margin-bottom:35px;
+
+}
+
+.hero h1{
+
+    color:#fff;
+
+    font-size:46px;
+
+    margin-bottom:15px;
+
+    font-weight:700;
+
+}
+
+.hero h2{
+
+    color:#FFD54F;
+
+    font-size:30px;
+
+    margin-bottom:20px;
+
+}
+
+.hero p{
+
+    color:white;
+
+    font-size:20px;
+
+    max-width:800px;
+
+    margin:auto;
+
+    line-height:1.8;
+
+    margin-bottom:35px;
+
+}
+
+.header-buttons{
+
+    display:flex;
+
+    gap:15px;
+
+    align-items:center;
+
+}
+
+.hero-buttons{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:20px;
+
+    flex-wrap:wrap;
+
+}
+
+.whatsapp-btn{
+
+    display:inline-block;
+
+    padding:15px 30px;
+
+    background:#25D366;
+
+    color:white;
+
+    text-decoration:none;
+
+    font-weight:600;
+
+    border-radius:50px;
+
+    transition:.3s;
+
+}
+
+.whatsapp-btn:hover{
+
+    background:#128C7E;
+
+    transform:translateY(-3px);
+
+}
+
+.floating-whatsapp{
+
+    position:fixed;
+
+    bottom:25px;
+
+    right:25px;
+
+    background:#25D366;
+
+    color:white;
+
+    padding:18px 24px;
+
+    text-decoration:none;
+
+    border-radius:50px;
+
+    font-weight:bold;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.35);
+
+    z-index:9999;
+
+}
+
+@media(max-width:768px){
+
+    .header{
+
+        flex-direction:column;
+
+        gap:20px;
+
+    }
+
+    .header-buttons{
+
+        flex-direction:column;
+
+        width:100%;
+
+    }
+
+    .hero-banner{
+
+        max-width:320px;
+
+    }
+
+    .hero h1{
+
+        font-size:30px;
+
+    }
+
+    .hero h2{
+
+        font-size:22px;
+
+    }
+
+    .hero p{
+
+        font-size:17px;
+
+    }
+
+    .hero-buttons{
+
+        flex-direction:column;
+
+    }
+
+    .hero-buttons a,
+    .hero-buttons button{
+
+        width:100%;
+
+    }
+
+}
+
+</style>
+
+<!-- Floating WhatsApp Button -->
+
+<a href="https://chat.whatsapp.com/COr14HXonaVF3NHUSnvOVM?s=sw&p=a&ilr=0"
+   target="_blank"
+   class="floating-whatsapp">
+
+    💬 Join Prayer Group
+
+</a>
+
+<!-- ================= BIBLE READER ================= -->
+
+<section class="card">
+
+    <div class="section-title">
+
+        📖 Read the Bible
+
+    </div>
+
+    <div class="bible-container">
+
+        <div id="booksList" class="books-list">
+
+        </div>
+
+        <div id="chaptersList" class="chapters-list">
+
+            <h3>Select a Book</h3>
+
+        </div>
+
+        <div id="chapterContent" class="chapter-content">
+
+            <h3>Choose a chapter to begin reading.</h3>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= DAILY ENCOURAGEMENT ================= -->
+
+<section class="card">
+
+    <div class="section-title">
+
+        🌞 Daily Encouragement
+
+    </div>
+
+    <p id="dailyEncouragement">
+
+        God is faithful.
+        Every testimony reminds us that He still works miracles.
+
+    </p>
+
+</section>
+
+<!-- ================= SEARCH ================= -->
+
+<section class="search-section">
+
+    <input
+        type="text"
+        id="searchInput"
+        placeholder="Search testimonies...">
+
+</section>
+
+
+<!-- ================= TESTIMONIES ================= -->
+
+<section class="card">
+
+    <div class="section-title">
+
+        🙌 Recent Testimonies
+
+    </div>
+
+    <p style="text-align:center;color:#777;margin-bottom:25px;">
+
+        Share what the Lord has done in your life and encourage others.
+
+    </p>
+
+    <div id="testimoniesContainer">
+
+        <!-- Firebase loads testimonies here -->
+
+    </div>
+
+</section>
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+    <img src="assets/logo.png"
+         class="footer-logo"
+         alt="Church Logo">
+
+    <h3>United Christian Fire🔥 and Miracle Fellowship</h3>
+
+    <p>
+
+        Giving God the Glory Through Every Testimony
+
+    </p>
+
+    <small>
+
+        © 2026 United Christian Fire🔥 and Miracle Fellowship Ministry
+
+    </small>
+
+</footer>
+
+<!-- ================= SHARE TESTIMONY MODAL ================= -->
+
+<div id="testimonyModal" class="modal">
+
+    <div class="modal-content">
+
+        <span class="close">&times;</span>
+
+        <h2>Share Your Testimony</h2>
+
+        <form id="testimonyForm">
+
+            <label>Your Name</label>
+
+            <input
+                type="text"
+                id="name"
+                placeholder="Anonymous">
+
+            <label>Title</label>
+
+            <input
+                type="text"
+                id="title"
+                required>
+
+            <label>Your Testimony</label>
+
+            <textarea
+                id="testimony"
+                rows="8"
+                required></textarea>
+
+            <button
+                type="submit"
+                class="primary-btn">
+
+                Submit Testimony
+
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+
+<!-- ================= FIREBASE SDK ================= -->
+
+<script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-app.js"></script>
+<script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-firestore.js"></script>
+
+<!-- ================= PROJECT SCRIPTS ================= -->
+
+<script src="js/firebase.js"></script>
+<script src="js/utils.js"></script>
+<script src="js/testimonies.js"></script>
+<script src="js/comments.js"></script>
+<script src="js/reactions.js"></script>
+<script src="bible/books.js"></script>
+<script src="bible/chapters.js"></script>
+<script src="bible/reader.js"></script>
+<script src="js/bibleVerse.js"></script>
+<script src="js/encouragement.js"></script>
+<script src="js/search.js"></script>
+<!-- APP MUST LOAD LAST -->
+<script src="js/app.js"></script>
+
+</body>
+</html>
